@@ -1,0 +1,510 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|c:\\users\\yash\\source\\repos\\usercrudandjwt\\usercrudandjwt\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|solutionrelative:usercrudandjwt\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|c:\\users\\yash\\source\\repos\\usercrudandjwt\\usercrudandjwt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|solutionrelative:usercrudandjwt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|c:\\users\\yash\\source\\repos\\usercrudandjwt\\usercrudandjwt\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|solutionrelative:usercrudandjwt\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|c:\\users\\yash\\source\\repos\\usercrudandjwt\\usercrudandjwt\\services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|solutionrelative:usercrudandjwt\\services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|c:\\users\\yash\\source\\repos\\usercrudandjwt\\usercrudandjwt\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|solutionrelative:usercrudandjwt\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|c:\\users\\yash\\source\\repos\\usercrudandjwt\\usercrudandjwt\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|solutionrelative:usercrudandjwt\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|c:\\users\\yash\\source\\repos\\usercrudandjwt\\usercrudandjwt\\services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|solutionrelative:usercrudandjwt\\services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|c:\\users\\yash\\source\\repos\\usercrudandjwt\\usercrudandjwt\\services\\implementations\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|solutionrelative:usercrudandjwt\\services\\implementations\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|c:\\users\\yash\\source\\repos\\usercrudandjwt\\usercrudandjwt\\services\\implementations\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|solutionrelative:usercrudandjwt\\services\\implementations\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|c:\\users\\yash\\source\\repos\\usercrudandjwt\\usercrudandjwt\\models\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|solutionrelative:usercrudandjwt\\models\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|c:\\users\\yash\\source\\repos\\usercrudandjwt\\usercrudandjwt\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|solutionrelative:usercrudandjwt\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|c:\\users\\yash\\source\\repos\\usercrudandjwt\\usercrudandjwt\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|solutionrelative:usercrudandjwt\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|c:\\users\\yash\\source\\repos\\usercrudandjwt\\usercrudandjwt\\models\\emailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|solutionrelative:usercrudandjwt\\models\\emailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|c:\\users\\yash\\source\\repos\\usercrudandjwt\\usercrudandjwt\\models\\userroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|solutionrelative:usercrudandjwt\\models\\userroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|c:\\users\\yash\\source\\repos\\usercrudandjwt\\usercrudandjwt\\services\\implementations\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|solutionrelative:usercrudandjwt\\services\\implementations\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|c:\\users\\yash\\source\\repos\\usercrudandjwt\\usercrudandjwt\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|solutionrelative:usercrudandjwt\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|c:\\users\\yash\\source\\repos\\usercrudandjwt\\usercrudandjwt\\dtos\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|solutionrelative:usercrudandjwt\\dtos\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|c:\\users\\yash\\source\\repos\\usercrudandjwt\\usercrudandjwt\\services\\interfaces\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|solutionrelative:usercrudandjwt\\services\\interfaces\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|c:\\users\\yash\\source\\repos\\usercrudandjwt\\usercrudandjwt\\dtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|solutionrelative:usercrudandjwt\\dtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|c:\\users\\yash\\source\\repos\\usercrudandjwt\\usercrudandjwt\\dtos\\refreshtokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|solutionrelative:usercrudandjwt\\dtos\\refreshtokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Migrations\\20260112125834_AddRefreshTokens.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:UserCRUDandJWT\\Migrations\\20260112125834_AddRefreshTokens.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|c:\\users\\yash\\source\\repos\\usercrudandjwt\\usercrudandjwt\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|solutionrelative:usercrudandjwt\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Migrations\\20260112121619_refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:UserCRUDandJWT\\Migrations\\20260112121619_refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|c:\\users\\yash\\source\\repos\\usercrudandjwt\\usercrudandjwt\\services\\interfaces\\ijwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|solutionrelative:usercrudandjwt\\services\\interfaces\\ijwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|c:\\users\\yash\\source\\repos\\usercrudandjwt\\usercrudandjwt\\data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|solutionrelative:usercrudandjwt\\data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|c:\\users\\yash\\source\\repos\\usercrudandjwt\\usercrudandjwt\\usercrudandjwt.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|solutionrelative:usercrudandjwt\\usercrudandjwt.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|c:\\users\\yash\\source\\repos\\usercrudandjwt\\usercrudandjwt\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|solutionrelative:usercrudandjwt\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|c:\\users\\yash\\source\\repos\\usercrudandjwt\\usercrudandjwt\\migrations\\20260112121619_refreshtoken.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7749E29-536C-4E96-B3F8-09890F1FCE96}|UserCRUDandJWT\\UserCRUDandJWT.csproj|solutionrelative:usercrudandjwt\\migrations\\20260112121619_refreshtoken.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UpdateUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\DTOs\\UpdateUserDto.cs",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\DTOs\\UpdateUserDto.cs",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\DTOs\\UpdateUserDto.cs",
+              "RelativeToolTip": "UserCRUDandJWT\\DTOs\\UpdateUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T11:45:04.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserRoles.cs",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Models\\UserRoles.cs",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\Models\\UserRoles.cs",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Models\\UserRoles.cs",
+              "RelativeToolTip": "UserCRUDandJWT\\Models\\UserRoles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T11:44:13.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Services\\Implementations\\EmailService.cs",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\Services\\Implementations\\EmailService.cs",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Services\\Implementations\\EmailService.cs",
+              "RelativeToolTip": "UserCRUDandJWT\\Services\\Implementations\\EmailService.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAA3wCEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T10:39:10.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Services\\Interfaces\\IEmailService.cs",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\Services\\Interfaces\\IEmailService.cs",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Services\\Interfaces\\IEmailService.cs",
+              "RelativeToolTip": "UserCRUDandJWT\\Services\\Interfaces\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T10:38:40.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmailSettings.cs",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Models\\EmailSettings.cs",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\Models\\EmailSettings.cs",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Models\\EmailSettings.cs",
+              "RelativeToolTip": "UserCRUDandJWT\\Models\\EmailSettings.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T10:38:09.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Services\\Implementations\\AuthService.cs",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\Services\\Implementations\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Services\\Implementations\\AuthService.cs",
+              "RelativeToolTip": "UserCRUDandJWT\\Services\\Implementations\\AuthService.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAkwIwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:13:50.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\appsettings.json",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\appsettings.json",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\appsettings.json",
+              "RelativeToolTip": "UserCRUDandJWT\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-09T10:33:20.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "JwtTokenService.cs",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Services\\Implementations\\JwtTokenService.cs",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\Services\\Implementations\\JwtTokenService.cs",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Services\\Implementations\\JwtTokenService.cs",
+              "RelativeToolTip": "UserCRUDandJWT\\Services\\Implementations\\JwtTokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T11:11:27.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Services\\Implementations\\UserService.cs",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\Services\\Implementations\\UserService.cs",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Services\\Implementations\\UserService.cs",
+              "RelativeToolTip": "UserCRUDandJWT\\Services\\Implementations\\UserService.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAswD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:13:29.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "UserCRUDandJWT\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAqwDIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:09:43.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Models\\User.cs",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Models\\User.cs",
+              "RelativeToolTip": "UserCRUDandJWT\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:09:18.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "UserCRUDandJWT\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:09:32.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\Services\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "UserCRUDandJWT\\Services\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:13:42.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Program.cs",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\Program.cs",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Program.cs",
+              "RelativeToolTip": "UserCRUDandJWT\\Program.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAwwF4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:32:10.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\DTOs\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\DTOs\\AuthResponseDto.cs",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\DTOs\\AuthResponseDto.cs",
+              "RelativeToolTip": "UserCRUDandJWT\\DTOs\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T12:55:02.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RefreshTokenDto.cs",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\DTOs\\RefreshTokenDto.cs",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\DTOs\\RefreshTokenDto.cs",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\DTOs\\RefreshTokenDto.cs",
+              "RelativeToolTip": "UserCRUDandJWT\\DTOs\\RefreshTokenDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T12:13:21.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "UserCRUDandJWT\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:09:02.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RefreshToken.cs",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Models\\RefreshToken.cs",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\Models\\RefreshToken.cs",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Models\\RefreshToken.cs",
+              "RelativeToolTip": "UserCRUDandJWT\\Models\\RefreshToken.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T12:51:24.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20260112125834_AddRefreshTokens.cs",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Migrations\\20260112125834_AddRefreshTokens.cs",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\Migrations\\20260112125834_AddRefreshTokens.cs",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Migrations\\20260112125834_AddRefreshTokens.cs",
+              "RelativeToolTip": "UserCRUDandJWT\\Migrations\\20260112125834_AddRefreshTokens.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T12:58:34.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "UserCRUDandJWT\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:10:11.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20260112121619_refreshtoken.cs",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Migrations\\20260112121619_refreshtoken.cs",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\Migrations\\20260112121619_refreshtoken.cs",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Migrations\\20260112121619_refreshtoken.cs",
+              "RelativeToolTip": "UserCRUDandJWT\\Migrations\\20260112121619_refreshtoken.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAjwAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T12:16:19.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20260112121619_refreshtoken.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Migrations\\20260112121619_refreshtoken.Designer.cs",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\Migrations\\20260112121619_refreshtoken.Designer.cs",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Migrations\\20260112121619_refreshtoken.Designer.cs",
+              "RelativeToolTip": "UserCRUDandJWT\\Migrations\\20260112121619_refreshtoken.Designer.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T12:26:23.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IJwtTokenService.cs",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Services\\Interfaces\\IJwtTokenService.cs",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\Services\\Interfaces\\IJwtTokenService.cs",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Services\\Interfaces\\IJwtTokenService.cs",
+              "RelativeToolTip": "UserCRUDandJWT\\Services\\Interfaces\\IJwtTokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T11:11:03.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\DTOs\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "UserCRUDandJWT\\DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:10:00.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AppDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Data\\AppDbContextFactory.cs",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\Data\\AppDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Data\\AppDbContextFactory.cs",
+              "RelativeToolTip": "UserCRUDandJWT\\Data\\AppDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:39:23.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Services\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\Services\\Interfaces\\IUserService.cs",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Services\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "UserCRUDandJWT\\Services\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:13:21.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UserCRUDandJWT.csproj",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\UserCRUDandJWT.csproj",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\UserCRUDandJWT.csproj",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\UserCRUDandJWT.csproj",
+              "RelativeToolTip": "UserCRUDandJWT\\UserCRUDandJWT.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-09T10:20:06.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "UserCRUDandJWT\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Yash\\source\\repos\\UserCRUDandJWT\\UserCRUDandJWT\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "UserCRUDandJWT\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:24:41.433Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

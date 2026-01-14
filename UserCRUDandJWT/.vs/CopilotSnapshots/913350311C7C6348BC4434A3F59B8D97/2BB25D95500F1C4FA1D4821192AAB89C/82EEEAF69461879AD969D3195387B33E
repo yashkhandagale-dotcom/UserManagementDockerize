@@ -1,0 +1,14 @@
+﻿using System;
+using UserCRUDandJWT.DTOs;
+using UserCRUDandJWT.Models;
+
+namespace UserCRUDandJWT.Services.Interfaces;
+    public interface IAuthService
+    {
+        Task RegisterAsync(RegisterDto dto);
+    Task<(string Token, string RefreshToken)> LoginAsync(LoginDto dto);
+    Task<string> RefreshTokenAsync(RefreshTokenDto dto);
+   
+
+}
+

@@ -1,0 +1,91 @@
+﻿using System.IdentityModel.Tokens.Jwt;
+using Microsoft.IdentityModel.Tokens;
+using Microsoft.EntityFrameworkCore;
+using System.Security.Cryptography;
+using System.Text;
+using UserCRUDandJWT.Data;
+using UserCRUDandJWT.DTOs;
+using UserCRUDandJWT.Models;
+using UserCRUDandJWT.Services.Interfaces;
+
+namespace UserCRUDandJWT.Services.Implementations { 
+
+public class AuthService : IAuthService
+{
+    private readonly AppDbContext _context;
+    private readonly IJwtTokenService _jwtTokenService;
+
+    public AuthService(AppDbContext context, IJwtTokenService jwtTokenService)
+    {
+        _context = context;
+        _jwtTokenService = jwtTokenService;
+    }
+
+    public async Task RegisterAsync(RegisterDto dto)
+    {
+        if (await _context.Users.AnyAsync(u => u.Email == dto.Email))
+            throw new Exception("User already exists");
+
+        if (await _context.Users.AnyAsync(u => u.Username == dto.Username))
+            throw new Exception("Choose a different username");
+
+        var user = new User
+        {
+            Username = dto.Username,
+            Email = dto.Email,
+            PasswordHash = HashPassword(dto.Password)
+        };
+
+        _context.Users.Add(user);
+        await _context.SaveChangesAsync();
+    }
+
+    public async Task<(string Token, string RefreshToken)> LoginAsync(LoginDto dto)
+    {
+        var user = await _context.Users.FirstOrDefaultAsync(u => u.Email == dto.Email);
+        if (user == null || user.PasswordHash != HashPassword(dto.Password))
+            throw new Exception("Invalid credentials");
+
+        var token = _jwtTokenService.GenerateToken(user);
+        var refreshToken = GenerateRefreshToken();
+
+        user.RefreshToken = refreshToken;
+        user.RefreshTokenExpiry = DateTime.UtcNow.AddDays(7);
+
+        await _context.SaveChangesAsync();
+
+        return (token, refreshToken);
+    }
+
+    public async Task<string> RefreshTokenAsync(RefreshTokenDto dto)
+    {
+        var user = await _context.Users.FirstOrDefaultAsync(u => u.RefreshToken == dto.RefreshToken);
+        if (user == null || user.RefreshTokenExpiry <= DateTime.UtcNow)
+            throw new Exception("Invalid or expired refresh token");
+
+        var newToken = _jwtTokenService.GenerateToken(user);
+        user.RefreshToken = GenerateRefreshToken();
+        user.RefreshTokenExpiry = DateTime.UtcNow.AddDays(7);
+
+        await _context.SaveChangesAsync();
+
+        return newToken;
+    }
+
+    private static string GenerateRefreshToken()
+    {
+        var randomNumber = new byte[32];
+        using var rng = RandomNumberGenerator.Create();
+        rng.GetBytes(randomNumber);
+        return Convert.ToBase64String(randomNumber);
+    }
+
+    private static string HashPassword(string password)
+    {
+        using var sha = SHA256.Create();
+        return Convert.ToBase64String(
+            sha.ComputeHash(Encoding.UTF8.GetBytes(password))
+        );
+    }
+}
+}
